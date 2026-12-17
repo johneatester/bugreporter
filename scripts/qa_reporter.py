@@ -16,6 +16,7 @@ QA_REPORTERS = [
     "john@everaccountable.com",
     "glicerio@everaccountable.com",
     "elijah@everaccountable.com",
+    "rheymon@everaccountable.com",  # Mon David
 ]
 
 SLACK_CHANNEL = "qa-team-bugs-reported"
